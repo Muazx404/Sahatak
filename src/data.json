@@ -1,0 +1,51 @@
+{
+  "doctors": [
+    {"id": "d001", "name": "Dr. Mohamed Ahmed", "specialty": "Internal Medicine"}
+  ],
+  "patients": [
+    {"id": "p001", "name": "Ahmed Hassan", "age": 54, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p002", "name": "Sara Ali", "age": 47, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p003", "name": "Omar Khalid", "age": 60, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p004", "name": "Fatima Mohamed", "age": 50, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p005", "name": "Ali Osman", "age": 65, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p006", "name": "Nour Hassan", "age": 52, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p007", "name": "Mohamed Salah", "age": 55, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p008", "name": "Huda Ahmed", "age": 48, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p009", "name": "Ibrahim Ali", "age": 59, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p010", "name": "Mariam Osman", "age": 51, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p011", "name": "Yasir Mohamed", "age": 56, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p012", "name": "Laila Hassan", "age": 46, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p013", "name": "Tariq Khalid", "age": 61, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p014", "name": "Salma Ali", "age": 49, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p015", "name": "Ahmed Osman", "age": 57, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p016", "name": "Hana Mohamed", "age": 53, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p017", "name": "Omar Ali", "age": 62, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p018", "name": "Noor Khalid", "age": 45, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p019", "name": "Khalid Mohamed", "age": 58, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p020", "name": "Fatima Hassan", "age": 50, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p021", "name": "Youssef Ali", "age": 63, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p022", "name": "Mona Khalid", "age": 47, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p023", "name": "Omar Mohamed", "age": 59, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p024", "name": "Laila Osman", "age": 52, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p025", "name": "Ahmed Khalid", "age": 55, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p026", "name": "Sara Mohamed", "age": 48, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p027", "name": "Ibrahim Hassan", "age": 60, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p028", "name": "Huda Osman", "age": 49, "disease": "hypertension", "doctor_id": "d001"},
+    {"id": "p029", "name": "Ali Mohamed", "age": 61, "disease": "diabetes", "doctor_id": "d001"},
+    {"id": "p030", "name": "Nour Ali", "age": 46, "disease": "hypertension", "doctor_id": "d001"}
+  ],
+  "measurements": [
+    
+    {"id":"m001","patient_id":"p001","type":"glucose","value":180,"unit":"mg/dL","date":"2026-03-26T08:00:00"},
+    {"id":"m002","patient_id":"p001","type":"glucose","value":280,"unit":"mg/dL","date":"2026-03-26T20:00:00"},
+    {"id":"m003","patient_id":"p002","type":"blood_pressure","systolic":165,"diastolic":100,"unit":"mmHg","date":"2026-03-26T09:00:00"},
+    {"id":"m004","patient_id":"p002","type":"blood_pressure","systolic":145,"diastolic":90,"unit":"mmHg","date":"2026-03-26T21:00:00"},
+    {"id":"m005","patient_id":"p003","type":"glucose","value":200,"unit":"mg/dL","date":"2026-03-26T07:30:00"},
+    {"id":"m006","patient_id":"p003","type":"glucose","value":240,"unit":"mg/dL","date":"2026-03-26T19:30:00"}
+
+  ],
+  "alerts": [
+    {"id":"a001","patient_id":"p001","measurement_id":"m002","type":"high_glucose","severity":"critical","message":"Glucose dangerously high","created_at":"2026-03-26T20:05:00","status":"unread"},
+    {"id":"a002","patient_id":"p002","measurement_id":"m003","type":"high_blood_pressure","severity":"warning","message":"Blood pressure elevated","created_at":"2026-03-26T09:05:00","status":"unread"}
+  ]
+}
